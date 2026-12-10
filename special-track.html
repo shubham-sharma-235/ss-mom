@@ -66,7 +66,7 @@
       .st-page p:last-child { margin-bottom: 0; }
 
       /* Intro */
-      .st-intro { padding: 56px 0 40px; }
+      .st-intro { padding: 8px 0 40px; }
       .st-eyebrow {
         display: inline-block;
         font-size: 12px;
@@ -363,6 +363,138 @@
       .st-sticky:hover { background: var(--navy3, #1e4475); color: #fff; }
       .st-sticky i { font-size: 14px; }
 
+
+      /* ================= SPECIAL TRACKS (tr- prefix) ================= */
+      .tr-wrap { padding: 48px 0 64px; background: #eef3fa; }
+      .tr-note {
+        display: grid; grid-template-columns: auto 1fr auto; gap: 18px; align-items: center;
+        padding: 20px 24px; margin-bottom: 40px;
+        background: #fff; border: 1px solid var(--st-line); border-left: 4px solid var(--st-navy);
+        border-radius: var(--r2, 10px); box-shadow: 0 10px 28px -18px rgba(15, 42, 74, 0.35);
+      }
+      .tr-note > i {
+        width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+        background: var(--st-navy); color: #fff; font-size: 17px;
+      }
+      .tr-note strong { display: block; font-size: 16.5px; color: var(--st-navy); margin-bottom: 2px; }
+      .tr-note p { margin: 0 !important; font-size: 15px; line-height: 1.6 !important; color: var(--st-muted); }
+      .tr-note p a { color: var(--st-navy); font-weight: 700; }
+      .tr-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+      .tr-head .st-h2 { margin: 0; }
+      .tr-head p { margin: 6px 0 0 !important; color: var(--st-muted); }
+      .tr-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .tr-card {
+        display: flex; flex-direction: column; padding: 24px;
+        background: #fff; border: 1px solid rgba(201, 213, 235, 0.8); border-radius: var(--r2, 10px);
+        box-shadow: 0 1px 2px rgba(15, 42, 74, 0.04), 0 12px 30px -16px rgba(15, 42, 74, 0.2);
+        transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+      }
+      .tr-card:hover { transform: translateY(-3px); border-color: var(--st-navy); box-shadow: 0 18px 40px -18px rgba(15, 42, 74, 0.35); }
+      .tr-card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+      .tr-card-num { font-size: 11.5px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--st-navy); }
+      .tr-card-count { font-size: 12px; font-weight: 600; color: var(--st-muted); background: var(--st-tint); padding: 3px 10px; border-radius: 999px; }
+      .tr-card h3 { margin: 0 0 10px; font-family: 'Lora', serif; font-size: 19px; line-height: 1.35; }
+      .tr-card h3 button { all: unset; cursor: pointer; color: var(--st-navy); }
+      .tr-card h3 button:hover { text-decoration: underline; text-underline-offset: 3px; }
+      .tr-card h3 button:focus-visible { outline: 2px solid var(--st-navy); outline-offset: 3px; }
+      .tr-card-about {
+        font-size: 14.5px !important; line-height: 1.6 !important; color: var(--st-muted); margin: 0 0 18px !important;
+        display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+      }
+      .tr-card-people { display: flex; align-items: center; gap: 12px; margin-top: auto; padding-top: 16px; border-top: 1px solid var(--st-line); }
+      .tr-faces { display: flex; flex: none; }
+      .tr-face { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; border: 2px solid #fff; box-shadow: 0 0 0 1px var(--st-line); }
+      .tr-face + .tr-face { margin-left: -10px; }
+      .tr-initials { display: grid; place-items: center; background: var(--st-tint); color: var(--st-navy); font-size: 12px; font-weight: 800; }
+      .tr-card-people > span { font-size: 13.5px; font-weight: 600; color: var(--st-text); line-height: 1.4; }
+      .tr-card-people small { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--st-muted); }
+      .tr-card-actions { display: flex; gap: 10px; margin-top: 18px; }
+      .tr-card-actions .st-btn { flex: 1; padding: 11px 14px; font-size: 14px; }
+      .st-page button.st-btn { cursor: pointer; font-family: inherit; }
+      .st-page button.st-btn-line { background: #fff; border: 1px solid var(--st-line); color: var(--st-navy); }
+      .st-page button.st-btn-line:hover { border-color: var(--st-navy); }
+      .st-btn i { font-size: 12px; }
+
+      /* Divider before the proposal guidelines */
+      .st-divider { padding: 56px 0 0; text-align: left; }
+
+      /* ================= TRACK POPUP ================= */
+      .tr-modal {
+        position: fixed !important; inset: 0 !important; margin: auto !important;
+        width: min(980px, calc(100vw - 32px)); max-height: calc(100vh - 48px); max-height: calc(100dvh - 48px);
+        padding: 0; border: 0; border-radius: 14px; overflow: hidden;
+        background: #fff; color: var(--txt, #000);
+        box-shadow: 0 40px 100px -20px rgba(10, 25, 45, 0.55);
+        font-family: 'Plus Jakarta Sans', sans-serif;
+      }
+      .tr-modal[open] { display: flex; flex-direction: column; height: fit-content; animation: trIn 0.25s ease; }
+      .tr-modal::backdrop { background: rgba(13, 27, 46, 0.62); backdrop-filter: blur(3px); }
+      @keyframes trIn { from { opacity: 0; transform: translateY(14px) scale(0.98); } to { opacity: 1; transform: none; } }
+      .tr-m-bar { position: absolute; top: 14px; right: 14px; z-index: 2; }
+      .tr-m-close {
+        width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.35);
+        background: rgba(255,255,255,0.12); color: #fff; font-size: 18px; cursor: pointer;
+      }
+      .tr-m-close:hover { background: rgba(255,255,255,0.25); }
+      .tr-m-content { display: flex; flex-direction: column; min-height: 0; flex: 1; }
+      .tr-m-head {
+        padding: 30px 72px 26px 36px; color: #fff;
+        background: linear-gradient(135deg, var(--navy, #1d3655) 0%, var(--navy3, #1e4475) 70%, var(--navy, #1d3655) 100%);
+      }
+      .tr-m-eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+      .tr-m-eyebrow span { font-size: 11.5px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--amber2, #bdcfdd); }
+      .tr-m-eyebrow .tr-m-label { color: #fff; background: rgba(255,255,255,0.14); padding: 2px 10px; border-radius: 999px; letter-spacing: 0.06em; }
+      .tr-m-head h2 { margin: 0; font-family: 'Lora', serif; font-size: clamp(21px, 2.6vw, 28px); line-height: 1.3; color: #fff; }
+      .tr-m-body { overflow-y: auto; padding: 8px 36px 28px; overscroll-behavior: contain; flex: 1; }
+      .tr-m-sec { padding: 24px 0; border-bottom: 1px solid var(--border, #c9d5eb); }
+      .tr-m-sec:last-child { border-bottom: 0; }
+      .tr-m-sec h3 { margin: 0 0 14px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--navy, #1d3655); }
+      .tr-m-sec p { margin: 0 0 14px; font-size: 15.5px; line-height: 1.8; color: #2d3748; }
+      .tr-m-sec p:last-child { margin-bottom: 0; }
+      .tr-topics { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 26px; counter-reset: t; }
+      .tr-topics li { counter-increment: t; position: relative; padding: 10px 12px 10px 44px; background: #f4f7fc; border-radius: 8px; font-size: 14.5px; line-height: 1.5; color: #1f2937; }
+      .tr-topics li::before {
+        content: counter(t); position: absolute; left: 10px; top: 9px; width: 24px; height: 24px; border-radius: 50%;
+        display: grid; place-items: center; background: var(--navy, #1d3655); color: #fff; font-size: 11.5px; font-weight: 800;
+      }
+      .tr-people { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+      .tr-person { display: flex; gap: 16px; align-items: flex-start; padding: 16px; border: 1px solid var(--border, #c9d5eb); border-radius: 10px; }
+      .tr-photo { width: 72px; height: 72px; flex: none; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 3px #e8f0fb; }
+      .tr-photo.tr-initials { font-size: 22px; font-weight: 800; letter-spacing: 0.02em; background: var(--navy, #1d3655); color: #fff; box-shadow: 0 0 0 3px #e8f0fb; }
+      .tr-person-info { display: flex; flex-direction: column; gap: 2px; min-width: 0; font-size: 14px; line-height: 1.5; color: #4a5568; }
+      .tr-person-info strong { font-size: 16px; color: var(--navy, #1d3655); margin-bottom: 2px; }
+      .tr-person-info a { color: var(--navy, #1d3655); word-break: break-word; }
+      .tr-m-foot {
+        display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+        padding: 14px 36px; border-top: 1px solid var(--border, #c9d5eb); background: #f8f9fc;
+      }
+      .tr-m-nav { display: flex; gap: 8px; }
+      .tr-m-nav button, .tr-m-submit {
+        display: inline-flex; align-items: center; gap: 8px; padding: 11px 16px; border-radius: var(--r, 6px);
+        font: 700 14px 'Plus Jakarta Sans', sans-serif; cursor: pointer; text-decoration: none;
+      }
+      .tr-m-nav button { background: #fff; border: 1px solid var(--border, #c9d5eb); color: var(--navy, #1d3655); }
+      .tr-m-nav button:hover { border-color: var(--navy, #1d3655); }
+      .tr-m-nav button:disabled { opacity: 0.4; cursor: default; }
+      .tr-m-pos { font-size: 13px; color: #4a5568; align-self: center; padding: 0 4px; }
+      .tr-m-submit { background: var(--navy, #1d3655); color: #fff; border: 0; }
+      .tr-m-submit:hover { background: var(--navy3, #1e4475); color: #fff; }
+      body.tr-lock { overflow: hidden; }
+
+      @media (max-width: 1040px) { .tr-grid { grid-template-columns: 1fr 1fr; } }
+      @media (max-width: 720px) {
+        .tr-grid { grid-template-columns: 1fr; }
+        .tr-note { grid-template-columns: auto 1fr; }
+        .tr-note .st-btn { grid-column: 1 / -1; }
+        .tr-modal { width: 100vw; max-width: 100vw; height: 100vh; height: 100dvh; max-height: 100dvh; border-radius: 0; }
+        .tr-m-head { padding: 22px 64px 20px 20px; }
+        .tr-m-body { padding: 4px 20px 20px; }
+        .tr-m-foot { padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px)); }
+        .tr-m-foot .tr-m-submit { flex: 1; justify-content: center; }
+        .tr-topics { grid-template-columns: 1fr; }
+        .tr-m-pos { display: none; }
+      }
+
       /* Responsive */
       @media (max-width: 960px) {
         .st-layout { grid-template-columns: 1fr; gap: 0; }
@@ -435,7 +567,7 @@
               </div>
             </div>
 
-            <a href="./index.html#submit" class="hnav-cta">
+            <a href="https://cmt3.research.microsoft.com/User/Login?ReturnUrl=%2FSSMOM2027%2FSubmission%2FIndex" class="hnav-cta" target="_blank" >
               Submit Paper
             </a>
           </nav>
@@ -480,7 +612,7 @@
       <a href="./view-source.html" onclick="closeDrawer()" class="drawer-sub">View Source</a>
       <a href="https://www.tourism.rajasthan.gov.in/jaipur.html" target="_blank" rel="noopener" onclick="closeDrawer()" class="drawer-sub">Jaipur Tourism</a>
 
-      <a href="./index.html#submit" onclick="closeDrawer()" class="drawer-btn">
+      <a href="https://cmt3.research.microsoft.com/User/Login?ReturnUrl=%2FSSMOM2027%2FSubmission%2FIndex" onclick="closeDrawer()" class="drawer-btn" target="_blank">
         Submit Paper
       </a>
     </nav>
@@ -491,15 +623,143 @@
         <div class="breadcrumb-nav">
           <a href="./index.html">Home</a>
           <i class="fa-solid fa-chevron-right" style="font-size: 10px; opacity: 0.5;"></i>
-          <span class="breadcrumb-current">Special Track Proposals</span>
+          <span class="breadcrumb-current">Special Tracks</span>
         </div>
-        <h1 class="page-title-main">Guidelines for Proposal of Special Tracks</h1>
+        <h1 class="page-title-main">Special Tracks</h1>
       </div>
     </div>
 
     <main class="st-page">
 
-      <!-- ===== Intro ===== -->
+      <!-- ================= SPECIAL TRACKS ================= -->
+      <section class="tr-wrap" id="special-tracks">
+        <div class="wrap">
+
+          <!-- Highlighted note -->
+          <div class="tr-note" role="note">
+            <i class="fa-solid fa-bullhorn"></i>
+            <div>
+              <strong>Note for authors</strong>
+              <p>Authors are advised to choose the required track in <a href="https://cmt3.research.microsoft.com/User/Login?ReturnUrl=%2FSSMOM2027%2FSubmission%2FIndex" target="_blank" rel="noopener">Microsoft CMT</a> while submitting their paper.</p>
+            </div>
+            <a class="st-btn st-btn-solid" href="https://cmt3.research.microsoft.com/User/Login?ReturnUrl=%2FSSMOM2027%2FSubmission%2FIndex" target="_blank" rel="noopener"><i class="fa-solid fa-paper-plane"></i> Submit Paper on CMT</a>
+          </div>
+
+          <div class="tr-head">
+            <div>
+              <span class="st-eyebrow">Special Tracks</span>
+              <h2 class="st-h2">Special Tracks at SS-MOM 2027</h2>
+              <p>Select a track to view its scope, topics and organizers.</p>
+            </div>
+            <a class="st-btn st-btn-line" href="#propose">Propose a Special Track <i class="fa-solid fa-arrow-down"></i></a>
+          </div>
+
+          <div class="tr-grid">
+            <article class="tr-card">
+              <div class="tr-card-top">
+                <span class="tr-card-num">Special Track 01</span>
+                <span class="tr-card-count">20 topics</span>
+              </div>
+              <h3><button type="button" class="tr-open" data-track="1">Advances in Industrial Systems, Supply Chains and AI-Enabled Operations in SMEs</button></h3>
+              <p class="tr-card-about">This track explores how industrial systems engineering, operations management and artificial intelligence can help small and medium enterprises (SMEs) become more competitive, leaner and more sustainable. SMEs are the backbone of manufacturing, logistics, healthcare and service economies. Yet many face barriers in adopting digital technologies, managing risk and building operational excellence. The track invites research and case-based insights that turn these challenges into practical gains.</p>
+              <div class="tr-card-people">
+                <div class="tr-faces"><span class="tr-face tr-initials" aria-hidden="true">SG</span><span class="tr-face tr-initials" aria-hidden="true">RP</span><span class="tr-face tr-initials" aria-hidden="true">AK</span></div>
+                <span><small>Topic Editors</small>Shrajal Gupta, Rakesh Phanden, Ajay Kumar</span>
+              </div>
+              <div class="tr-card-actions">
+                <button type="button" class="st-btn st-btn-line tr-open" data-track="1">View details <i class="fa-solid fa-arrow-right"></i></button>
+                <a class="st-btn st-btn-solid" href="https://cmt3.research.microsoft.com/User/Login?ReturnUrl=%2FSSMOM2027%2FSubmission%2FIndex" target="_blank" rel="noopener">Submit Paper</a>
+              </div>
+            </article>
+            <article class="tr-card">
+              <div class="tr-card-top">
+                <span class="tr-card-num">Special Track 02</span>
+                <span class="tr-card-count">15 topics</span>
+              </div>
+              <h3><button type="button" class="tr-open" data-track="2">Composite Materials and Manufacturing: 3D Printing, Fiber Reinforcement, and Advanced Applications</button></h3>
+              <p class="tr-card-about">This special session focuses on recent advances in 3D printed composites, fiber reinforced composites, and related emerging areas in composite materials and manufacturing. Composite materials are playing an increasingly important role in modern engineering applications due to their high strength-to-weight ratio, enhanced durability, corrosion resistance, and multifunctional performance. At the same time, additive manufacturing has opened new possibilities for fabricating complex composite structures with tailored properties and improved material efficiency.</p>
+              <div class="tr-card-people">
+                <div class="tr-faces"><span class="tr-face tr-initials" aria-hidden="true">PK</span><span class="tr-face tr-initials" aria-hidden="true">MH</span></div>
+                <span><small>Session organizer</small>Prof. Pankaj Kumar, Dr. Manowar Hussain</span>
+              </div>
+              <div class="tr-card-actions">
+                <button type="button" class="st-btn st-btn-line tr-open" data-track="2">View details <i class="fa-solid fa-arrow-right"></i></button>
+                <a class="st-btn st-btn-solid" href="https://cmt3.research.microsoft.com/User/Login?ReturnUrl=%2FSSMOM2027%2FSubmission%2FIndex" target="_blank" rel="noopener">Submit Paper</a>
+              </div>
+            </article>
+            <article class="tr-card">
+              <div class="tr-card-top">
+                <span class="tr-card-num">Special Track 03</span>
+                <span class="tr-card-count">15 topics</span>
+              </div>
+              <h3><button type="button" class="tr-open" data-track="3">Diffusion, Coatings, and Surface Performance</button></h3>
+              <p class="tr-card-about">This special session focuses on recent advances in diffusion-based surface engineering, coating technologies, and the performance of engineered surfaces. Surface and near-surface properties play a decisive role in determining the durability, functionality, and service life of engineering components. Diffusion processes—whether thermal, thermochemical, or plasma-assisted—enable controlled modification of surface chemistry and microstructure, while advanced coating techniques offer tailored protection and multifunctional performance. Together, these technologies are essential for improving wear resistance, corrosion resistance, fatigue life, and high-temperature stability across demanding engineering applications.</p>
+              <div class="tr-card-people">
+                <div class="tr-faces"><span class="tr-face tr-initials" aria-hidden="true">GM</span></div>
+                <span><small>Session organizer</small>Dr. Gowrishankar M C</span>
+              </div>
+              <div class="tr-card-actions">
+                <button type="button" class="st-btn st-btn-line tr-open" data-track="3">View details <i class="fa-solid fa-arrow-right"></i></button>
+                <a class="st-btn st-btn-solid" href="https://cmt3.research.microsoft.com/User/Login?ReturnUrl=%2FSSMOM2027%2FSubmission%2FIndex" target="_blank" rel="noopener">Submit Paper</a>
+              </div>
+            </article>
+            <article class="tr-card">
+              <div class="tr-card-top">
+                <span class="tr-card-num">Special Track 04</span>
+                <span class="tr-card-count">14 topics</span>
+              </div>
+              <h3><button type="button" class="tr-open" data-track="4">Thermochemical and Thermomechanical Treatment Technologies</button></h3>
+              <p class="tr-card-about">This special session focuses on recent advances in thermochemical and thermomechanical treatment technologies and their role in tailoring the microstructure, mechanical properties, and service performance of engineering materials. Thermochemical treatments enable controlled modification of surface and subsurface chemistry through diffusion of elements such as carbon, nitrogen, boron, and others, while thermomechanical treatments combine controlled deformation with thermal cycles to refine microstructure and enhance strength, toughness, and fatigue resistance. These technologies are fundamental to modern manufacturing, offering cost-effective routes to improved performance in metals, alloys, and advanced materials.</p>
+              <div class="tr-card-people">
+                <div class="tr-faces"><span class="tr-face tr-initials" aria-hidden="true">GM</span></div>
+                <span><small>Session organizer</small>Dr. Gowrishankar M C</span>
+              </div>
+              <div class="tr-card-actions">
+                <button type="button" class="st-btn st-btn-line tr-open" data-track="4">View details <i class="fa-solid fa-arrow-right"></i></button>
+                <a class="st-btn st-btn-solid" href="https://cmt3.research.microsoft.com/User/Login?ReturnUrl=%2FSSMOM2027%2FSubmission%2FIndex" target="_blank" rel="noopener">Submit Paper</a>
+              </div>
+            </article>
+            <article class="tr-card">
+              <div class="tr-card-top">
+                <span class="tr-card-num">Special Track 05</span>
+                <span class="tr-card-count">15 topics</span>
+              </div>
+              <h3><button type="button" class="tr-open" data-track="5">Soft Computing and Optimization in Manufacturing Systems</button></h3>
+              <p class="tr-card-about">This special session focuses on recent advances in soft computing techniques and optimization methodologies applied to manufacturing systems. As manufacturing grows increasingly complex, data-driven, and interconnected, traditional analytical approaches alone are often insufficient to address the inherent nonlinearity, uncertainty, and multi-objective nature of modern production problems. Soft computing tools—such as fuzzy logic, neural networks, evolutionary algorithms, and machine learning—together with advanced optimization methods offer powerful means to model, predict, and improve manufacturing performance across design, planning, processing, and control functions.</p>
+              <div class="tr-card-people">
+                <div class="tr-faces"><span class="tr-face tr-initials" aria-hidden="true">SK</span></div>
+                <span><small>Session organizer</small>Dr. Subraya Krishna Bhat</span>
+              </div>
+              <div class="tr-card-actions">
+                <button type="button" class="st-btn st-btn-line tr-open" data-track="5">View details <i class="fa-solid fa-arrow-right"></i></button>
+                <a class="st-btn st-btn-solid" href="https://cmt3.research.microsoft.com/User/Login?ReturnUrl=%2FSSMOM2027%2FSubmission%2FIndex" target="_blank" rel="noopener">Submit Paper</a>
+              </div>
+            </article>
+            <article class="tr-card">
+              <div class="tr-card-top">
+                <span class="tr-card-num">Special Track 06</span>
+                <span class="tr-card-count">10 topics</span>
+              </div>
+              <h3><button type="button" class="tr-open" data-track="6">Sustainable Materials, Bio-Lubricants, and Green Manufacturing</button></h3>
+              <p class="tr-card-about">This special session focuses on sustainable materials, bio-based lubricants, and environmentally conscious manufacturing. Growing environmental concerns are driving research into natural fiber composites, bio-lubricants, recyclable materials, and energy-efficient processes. The session brings together work on material development, performance characterization, and optimization of sustainable engineering solutions.</p>
+              <div class="tr-card-people">
+                <div class="tr-faces"><span class="tr-face tr-initials" aria-hidden="true">SK</span></div>
+                <span><small>Session organizer</small>Dr. Subraya Krishna Bhat</span>
+              </div>
+              <div class="tr-card-actions">
+                <button type="button" class="st-btn st-btn-line tr-open" data-track="6">View details <i class="fa-solid fa-arrow-right"></i></button>
+                <a class="st-btn st-btn-solid" href="https://cmt3.research.microsoft.com/User/Login?ReturnUrl=%2FSSMOM2027%2FSubmission%2FIndex" target="_blank" rel="noopener">Submit Paper</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <div class="wrap st-divider" id="propose">
+        <span class="st-eyebrow">Propose a Special Track</span>
+      </div>
+
+      <!-- ===== Intro (proposal guidelines) ===== -->
       <section class="st-intro">
         <div class="wrap">
           <span class="st-eyebrow">Call for Special Track Proposals</span>
@@ -773,6 +1033,154 @@
       <i class="fa-solid fa-paper-plane"></i> Submit Proposal
     </a>
 
+
+    <!-- ================= TRACK POPUP ================= -->
+    <dialog class="tr-modal" id="trModal" aria-labelledby="trModalTitle">
+      <div class="tr-m-bar"><button type="button" class="tr-m-close" id="trClose" aria-label="Close">&#x2715;</button></div>
+      <div class="tr-m-content" id="trContent"></div>
+      <div class="tr-m-foot">
+        <div class="tr-m-nav">
+          <button type="button" id="trPrev"><i class="fa-solid fa-arrow-left"></i> Previous</button>
+          <span class="tr-m-pos" id="trPos"></span>
+          <button type="button" id="trNext">Next <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+        <a class="tr-m-submit" href="https://cmt3.research.microsoft.com/User/Login?ReturnUrl=%2FSSMOM2027%2FSubmission%2FIndex" target="_blank" rel="noopener"><i class="fa-solid fa-paper-plane"></i> Submit Paper</a>
+      </div>
+    </dialog>
+
+    <template id="track-1" data-title="Advances in Industrial Systems, Supply Chains and AI-Enabled Operations in SMEs">
+      <div class="tr-m-head">
+        <div class="tr-m-eyebrow"><span>Special Track 01</span></div>
+        <h2 id="trModalTitle">Advances in Industrial Systems, Supply Chains and AI-Enabled Operations in SMEs</h2>
+      </div>
+      <div class="tr-m-body">
+        <section class="tr-m-sec">
+          <h3>About this track</h3>
+          <p>This track explores how industrial systems engineering, operations management and artificial intelligence can help small and medium enterprises (SMEs) become more competitive, leaner and more sustainable. SMEs are the backbone of manufacturing, logistics, healthcare and service economies. Yet many face barriers in adopting digital technologies, managing risk and building operational excellence. The track invites research and case-based insights that turn these challenges into practical gains.</p><p>Papers, panels and presentations will focus on how systems, supply chains and digital tools are designed, adopted and managed to improve performance, quality, resilience and sustainability. Contributions that bridge theory and practice are especially welcome. These may draw on systems thinking, operations research, Lean Six Sigma, human factors, data analytics, multi-criteria decision making and management science.</p><p>We welcome researchers, practitioners, engineers, consultants, policymakers and graduate students working in industrial engineering, operations and supply chain management, business analytics and related fields. Early-career researchers and doctoral candidates are encouraged to present work in progress.</p>
+        </section>
+        <section class="tr-m-sec">
+          <h3>Topics covered (but not limited to)</h3>
+          <ul class="tr-topics">
+            <li>AI and IoT applications in manufacturing and service SMEs</li><li>AI adoption, readiness and governance in small and medium enterprises</li><li>Barriers and enablers of digital transformation in SMEs</li><li>Circular economy, closed-loop supply chains and net-zero practices</li><li>Cyber-physical systems and real-time decision support</li><li>Data and business analytics for industrial operations</li><li>Digital literacy and workforce skills for Industry 4.0</li><li>Energy-efficient and sustainable production systems</li><li>Generative AI in operations and supply chain management</li><li>Human-systems integration and ergonomics</li><li>Industry 4.0, Quality 4.0 and digital twins</li><li>Inventory control and demand forecasting under uncertainty</li><li>Lean Six Sigma, operational excellence and continuous improvement</li><li>Machine learning in production planning and scheduling</li><li>Modelling and simulation of production and service systems</li><li>Multi-criteria decision making in manufacturing and supply chains</li><li>Organisational behaviour and change management in operations</li><li>Process planning and job-shop scheduling optimisation</li><li>Reliability, maintenance and risk analysis</li><li>Supply chain resilience, risk and sustainability metrics</li>
+          </ul>
+        </section>
+        <section class="tr-m-sec">
+          <h3>Topic Editors</h3>
+          <div class="tr-people"><div class="tr-person"><span class="tr-photo tr-initials" aria-hidden="true">SG</span><div class="tr-person-info"><strong><a href="https://www.jaipuria.ac.in/faculty/shrajal-gupta/" target="_blank" rel="noopener">Shrajal Gupta</a></strong><span>Jaipuria Institute of Management</span><span><a href="tel:+918437185854">Shrajal Gupta +91 84371 85854</a></span></div></div><div class="tr-person"><span class="tr-photo tr-initials" aria-hidden="true">RP</span><div class="tr-person-info"><strong><a href="https://staff-profiles.cqu.edu.au/home/view/29610" target="_blank" rel="noopener">Rakesh Phanden</a></strong><span>Victoria University, Melbourne, Australia</span><span>Contact: <a href="mailto:Rakesh.Phanden@vu.edu.au">Rakesh.Phanden@vu.edu.au</a></span></div></div><div class="tr-person"><span class="tr-photo tr-initials" aria-hidden="true">AK</span><div class="tr-person-info"><strong><a href="https://jaipur.manipal.edu/fosta/faculty-details.php?url=912/" target="_blank" rel="noopener">Ajay Kumar</a></strong><span>Manipal University Jaipur</span></div></div></div>
+        </section>
+      </div>
+    </template>
+    <template id="track-2" data-title="Composite Materials and Manufacturing: 3D Printing, Fiber Reinforcement, and Advanced Applications">
+      <div class="tr-m-head">
+        <div class="tr-m-eyebrow"><span>Special Track 02</span><span class="tr-m-label">Special Session (Track)</span></div>
+        <h2 id="trModalTitle">Composite Materials and Manufacturing: 3D Printing, Fiber Reinforcement, and Advanced Applications</h2>
+      </div>
+      <div class="tr-m-body">
+        <section class="tr-m-sec">
+          <h3>About this track</h3>
+          <p>This special session focuses on recent advances in 3D printed composites, fiber reinforced composites, and related emerging areas in composite materials and manufacturing. Composite materials are playing an increasingly important role in modern engineering applications due to their high strength-to-weight ratio, enhanced durability, corrosion resistance, and multifunctional performance. At the same time, additive manufacturing has opened new possibilities for fabricating complex composite structures with tailored properties and improved material efficiency.</p><p>The session aims to bring together researchers, academicians, industry professionals, and students working on the development, design, manufacturing, characterization, modelling, and applications of composite materials. It will cover a broad range of topics including conventional fiber reinforced composites, additive manufactured composites, nano-reinforced composites, hybrid composites, sustainable composites, and multifunctional materials for advanced engineering sectors. The session will provide a platform to discuss both fundamental research and industrial applications in aerospace, automotive, biomedical, marine, defense, civil, and energy sectors.</p>
+        </section>
+        <section class="tr-m-sec">
+          <h3>Topics of interest include, but are not limited to:</h3>
+          <ul class="tr-topics">
+            <li>3D printed composites and additive manufacturing of composite materials</li><li>Fiber reinforced polymer, metal, and ceramic composites</li><li>Continuous fiber, short fiber, and woven fiber reinforced composites</li><li>Hybrid composites and multifunctional composite materials</li><li>Natural fiber and sustainable composite materials</li><li>Nano-composites and particle reinforced composites</li><li>Composite feedstock development and material processing</li><li>Mechanical, thermal, tribological, fatigue, and impact behavior</li><li>Interfacial bonding, delamination, porosity, and defect analysis</li><li>Process optimization and quality improvement in composite manufacturing</li><li>Design, modelling, and simulation of composite structures</li><li>Machine learning and artificial intelligence in composite materials research</li><li>Bio-inspired, lightweight, and lattice composite structures</li><li>Repair, recycling, and life cycle aspects of composites</li><li>Industrial applications of advanced composite materials</li>
+          </ul>
+        </section>
+        <section class="tr-m-sec">
+          <h3>Session organizer</h3>
+          <div class="tr-people"><div class="tr-person"><span class="tr-photo tr-initials" aria-hidden="true">PK</span><div class="tr-person-info"><strong>Prof. Pankaj Kumar</strong><span>Dean Research Grants and Consultancy</span><span>SR University, Warangal</span><span>Telangana, India</span><span>Email: <a href="mailto:pikupankaj82@gmail.com">pikupankaj82@gmail.com</a></span><span><a href="tel:+918603438501">Ph. No.: +91-8603438501</a></span></div></div><div class="tr-person"><span class="tr-photo tr-initials" aria-hidden="true">MH</span><div class="tr-person-info"><strong>Dr. Manowar Hussain</strong><span>Assistant Professor</span><span>BIT Sindri</span><span>Jharkhand, India</span><span>Email: <a href="mailto:manowar.bit07@gmail.com">manowar.bit07@gmail.com</a></span><span><a href="tel:+918271823853">Ph. No.: +91-8271823853</a></span></div></div></div>
+        </section>
+      </div>
+    </template>
+    <template id="track-3" data-title="Diffusion, Coatings, and Surface Performance">
+      <div class="tr-m-head">
+        <div class="tr-m-eyebrow"><span>Special Track 03</span><span class="tr-m-label">Special Session (Track)</span></div>
+        <h2 id="trModalTitle">Diffusion, Coatings, and Surface Performance</h2>
+      </div>
+      <div class="tr-m-body">
+        <section class="tr-m-sec">
+          <h3>About this track</h3>
+          <p>This special session focuses on recent advances in diffusion-based surface engineering, coating technologies, and the performance of engineered surfaces. Surface and near-surface properties play a decisive role in determining the durability, functionality, and service life of engineering components. Diffusion processes—whether thermal, thermochemical, or plasma-assisted—enable controlled modification of surface chemistry and microstructure, while advanced coating techniques offer tailored protection and multifunctional performance. Together, these technologies are essential for improving wear resistance, corrosion resistance, fatigue life, and high-temperature stability across demanding engineering applications.</p><p>The session aims to bring together researchers, academicians, industry professionals, and students working on the development, processing, characterization, modelling, and application of diffusion treatments and coating systems. It will cover a broad range of topics including thermochemical diffusion treatments, physical and chemical vapor deposition, thermal spray coatings, electrodeposition, laser-based surface modification, and emerging surface engineering strategies. The session will provide a platform to discuss both fundamental research and industrial applications in aerospace, automotive, biomedical, marine, defense, energy, and manufacturing sectors.</p>
+        </section>
+        <section class="tr-m-sec">
+          <h3>Topics of interest include, but are not limited to:</h3>
+          <ul class="tr-topics">
+            <li>Diffusion mechanisms and kinetics in surface modification</li><li>Thermochemical treatments (carburizing, nitriding, boriding, carbonitriding)</li><li>Plasma-assisted and laser-based diffusion processes</li><li>Physical and chemical vapor deposition (PVD/CVD) coatings</li><li>Thermal spray and cold spray coatings</li><li>Electrodeposition, electroless plating, and conversion coatings</li><li>Nanostructured, multilayer, and composite coatings</li><li>Anti-wear, anti-corrosion, and high-temperature protective coatings</li><li>Surface topography, microstructure, and interfacial characterization</li><li>Adhesion, residual stress, and coating-substrate compatibility</li><li>Tribological, fatigue, and corrosion performance of coated surfaces</li><li>Surface hardening and residual stress engineering</li><li>Modelling and simulation of diffusion and coating processes</li><li>Process optimization and quality control in surface engineering</li><li>Industrial applications of diffusion treatments and advanced coatings</li>
+          </ul>
+        </section>
+        <section class="tr-m-sec">
+          <h3>Session organizer</h3>
+          <div class="tr-people"><div class="tr-person"><span class="tr-photo tr-initials" aria-hidden="true">GM</span><div class="tr-person-info"><strong>Dr. Gowrishankar M C</strong><span>Professor,</span><span>School of Mechanical Engineering,</span><span>MIT Manipal</span><span>Email: <a href="mailto:gowri.shankarmc@manipal.edu">gowri.shankarmc@manipal.edu</a></span></div></div></div>
+        </section>
+      </div>
+    </template>
+    <template id="track-4" data-title="Thermochemical and Thermomechanical Treatment Technologies">
+      <div class="tr-m-head">
+        <div class="tr-m-eyebrow"><span>Special Track 04</span><span class="tr-m-label">Special Session (Track)</span></div>
+        <h2 id="trModalTitle">Thermochemical and Thermomechanical Treatment Technologies</h2>
+      </div>
+      <div class="tr-m-body">
+        <section class="tr-m-sec">
+          <h3>About this track</h3>
+          <p>This special session focuses on recent advances in thermochemical and thermomechanical treatment technologies and their role in tailoring the microstructure, mechanical properties, and service performance of engineering materials. Thermochemical treatments enable controlled modification of surface and subsurface chemistry through diffusion of elements such as carbon, nitrogen, boron, and others, while thermomechanical treatments combine controlled deformation with thermal cycles to refine microstructure and enhance strength, toughness, and fatigue resistance. These technologies are fundamental to modern manufacturing, offering cost-effective routes to improved performance in metals, alloys, and advanced materials.</p><p>The session aims to bring together researchers, academicians, industry professionals, and students working on the development, processing, characterization, modelling, and application of thermochemical and thermomechanical treatments. It will cover a broad range of topics including conventional and advanced heat treatment processes, surface hardening techniques, thermo-mechanical processing of steels and non-ferrous alloys, and emerging hybrid treatment strategies. The session will provide a platform to discuss both fundamental research and industrial applications in aerospace, automotive, biomedical, marine, defense, energy, and manufacturing sectors.</p>
+        </section>
+        <section class="tr-m-sec">
+          <h3>Topics of interest include, but are not limited to:</h3>
+          <ul class="tr-topics">
+            <li>Thermochemical treatments (carburizing, nitriding, boriding, carbonitriding, nitrocarburizing)</li><li>Plasma, laser, and induction-assisted surface treatments</li><li>Thermomechanical processing and controlled rolling</li><li>Heat treatment of steels, superalloys, and non-ferrous alloys</li><li>Surface hardening and case-depth control</li><li>Microstructure evolution and phase transformation during treatment</li><li>Residual stress generation and control</li><li>Grain refinement and precipitation strengthening</li><li>Mechanical properties: hardness, strength, toughness, fatigue, and wear</li><li>Distortion, cracking, and defect analysis in treated components</li><li>Modelling and simulation of thermochemical and thermomechanical processes</li><li>Process optimization, automation, and quality control</li><li>Energy efficiency and sustainability in heat treatment</li><li>Industrial applications of thermochemical and thermomechanical treatments</li>
+          </ul>
+        </section>
+        <section class="tr-m-sec">
+          <h3>Session organizer</h3>
+          <div class="tr-people"><div class="tr-person"><span class="tr-photo tr-initials" aria-hidden="true">GM</span><div class="tr-person-info"><strong>Dr. Gowrishankar M C</strong><span>Professor,</span><span>School of Mechanical Engineering,</span><span>MIT Manipal</span><span>Email: <a href="mailto:gowri.shankarmc@manipal.edu">gowri.shankarmc@manipal.edu</a></span></div></div></div>
+        </section>
+      </div>
+    </template>
+    <template id="track-5" data-title="Soft Computing and Optimization in Manufacturing Systems">
+      <div class="tr-m-head">
+        <div class="tr-m-eyebrow"><span>Special Track 05</span><span class="tr-m-label">Special Session (Track)</span></div>
+        <h2 id="trModalTitle">Soft Computing and Optimization in Manufacturing Systems</h2>
+      </div>
+      <div class="tr-m-body">
+        <section class="tr-m-sec">
+          <h3>About this track</h3>
+          <p>This special session focuses on recent advances in soft computing techniques and optimization methodologies applied to manufacturing systems. As manufacturing grows increasingly complex, data-driven, and interconnected, traditional analytical approaches alone are often insufficient to address the inherent nonlinearity, uncertainty, and multi-objective nature of modern production problems. Soft computing tools—such as fuzzy logic, neural networks, evolutionary algorithms, and machine learning—together with advanced optimization methods offer powerful means to model, predict, and improve manufacturing performance across design, planning, processing, and control functions.</p><p>The session aims to bring together researchers, academicians, industry professionals, and students working on the development, application, and validation of soft computing and optimization approaches in manufacturing. It will cover a broad range of topics including intelligent process modelling, parameter optimization, predictive maintenance, scheduling, quality prediction, and decision support in manufacturing systems. The session will provide a platform to discuss both fundamental research and industrial applications in aerospace, automotive, biomedical, electronics, defense, energy, and general manufacturing sectors.</p>
+        </section>
+        <section class="tr-m-sec">
+          <h3>Topics of interest include, but are not limited to:</h3>
+          <ul class="tr-topics">
+            <li>Fuzzy logic and fuzzy inference systems in manufacturing</li><li>Artificial neural networks and deep learning for process modelling</li><li>Evolutionary and swarm intelligence algorithms (GA, PSO, ACO, etc.)</li><li>Multi-objective and multi-criteria optimization</li><li>Machine learning for quality prediction and process control</li><li>Optimization of machining, forming, casting, and additive manufacturing processes</li><li>Production planning, scheduling, and resource allocation</li><li>Predictive maintenance and fault diagnosis</li><li>Supply chain and logistics optimization</li><li>Digital twins and simulation-based optimization</li><li>Hybrid and metaheuristic optimization approaches</li><li>Uncertainty modelling and robust optimization</li><li>Intelligent decision support and expert systems</li><li>Industry 4.0, IoT, and data-driven manufacturing analytics</li><li>Case studies and industrial applications of soft computing and optimization</li>
+          </ul>
+        </section>
+        <section class="tr-m-sec">
+          <h3>Session organizer</h3>
+          <div class="tr-people"><div class="tr-person"><span class="tr-photo tr-initials" aria-hidden="true">SK</span><div class="tr-person-info"><strong>Dr. Subraya Krishna Bhat</strong><span>Assistant Professor – Senior Scale</span><span>School of Mechanical Engineering,</span><span>MIT Manipal</span><span>Email: <a href="mailto:sk.bhat@manipal.edu">sk.bhat@manipal.edu</a></span></div></div></div>
+        </section>
+      </div>
+    </template>
+    <template id="track-6" data-title="Sustainable Materials, Bio-Lubricants, and Green Manufacturing">
+      <div class="tr-m-head">
+        <div class="tr-m-eyebrow"><span>Special Track 06</span><span class="tr-m-label">Special Session (Track)</span></div>
+        <h2 id="trModalTitle">Sustainable Materials, Bio-Lubricants, and Green Manufacturing</h2>
+      </div>
+      <div class="tr-m-body">
+        <section class="tr-m-sec">
+          <h3>About this track</h3>
+          <p>This special session focuses on sustainable materials, bio-based lubricants, and environmentally conscious manufacturing. Growing environmental concerns are driving research into natural fiber composites, bio-lubricants, recyclable materials, and energy-efficient processes. The session brings together work on material development, performance characterization, and optimization of sustainable engineering solutions.</p>
+        </section>
+        <section class="tr-m-sec">
+          <h3>Topics of interest include, but are not limited to:</h3>
+          <ul class="tr-topics">
+            <li>Natural fiber and hybrid sustainable composites</li><li>Bio-lubricants and bio-based lubricant optimization</li><li>Cellulose- and biomass-reinforced materials</li><li>Recycling, life cycle, and circular economy aspects</li><li>Green and energy-efficient manufacturing processes</li><li>Sustainable tribology and wear-resistant eco-composites</li><li>Waste-derived and agricultural-residue materials</li><li>Performance characterization of sustainable materials</li><li>ML and optimization for sustainable material design</li><li>Industrial and environmental applications</li>
+          </ul>
+        </section>
+        <section class="tr-m-sec">
+          <h3>Session organizer</h3>
+          <div class="tr-people"><div class="tr-person"><span class="tr-photo tr-initials" aria-hidden="true">SK</span><div class="tr-person-info"><strong>Dr. Subraya Krishna Bhat</strong><span>Assistant Professor – Senior Scale</span><span>School of Mechanical Engineering,</span><span>MIT Manipal</span><span>Email: <a href="mailto:sk.bhat@manipal.edu">sk.bhat@manipal.edu</a></span></div></div></div>
+        </section>
+      </div>
+    </template>
+
     <button id="btt" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" title="Back to Top">&#8679;</button>
 
     <script src="./app.js"></script>
@@ -793,6 +1201,51 @@
           });
         }, { rootMargin: '-30% 0px -60% 0px' });
         document.querySelectorAll('.st-sec').forEach(function (s) { obs.observe(s); });
+      })();
+
+      // Special track popup
+      (function () {
+        var N = 6;
+        var dlg = document.getElementById('trModal');
+        var box = document.getElementById('trContent');
+        var prev = document.getElementById('trPrev'), next = document.getElementById('trNext'), pos = document.getElementById('trPos');
+        if (!dlg || typeof dlg.showModal !== 'function') return;
+        var cur = 0, opener = null;
+        function show(i) {
+          var t = document.getElementById('track-' + i);
+          if (!t) return;
+          cur = i;
+          box.innerHTML = '';
+          box.appendChild(t.content.cloneNode(true));
+          prev.disabled = i <= 1; next.disabled = i >= N;
+          pos.textContent = i + ' of ' + N;
+          var body = box.querySelector('.tr-m-body'); if (body) body.scrollTop = 0;
+          if (location.hash !== '#track-' + i) history.replaceState(null, '', '#track-' + i);
+        }
+        function open(i, from) {
+          opener = from || null;
+          show(i);
+          if (!dlg.open) { dlg.showModal(); document.body.classList.add('tr-lock'); }
+        }
+        function close() { dlg.close(); }
+        dlg.addEventListener('close', function () {
+          document.body.classList.remove('tr-lock');
+          if (location.hash.indexOf('#track-') === 0) history.replaceState(null, '', location.pathname + location.search);
+          if (opener) opener.focus();
+        });
+        document.querySelectorAll('.tr-open').forEach(function (b) {
+          b.addEventListener('click', function () { open(+b.getAttribute('data-track'), b); });
+        });
+        document.getElementById('trClose').addEventListener('click', close);
+        prev.addEventListener('click', function () { if (cur > 1) show(cur - 1); });
+        next.addEventListener('click', function () { if (cur < N) show(cur + 1); });
+        dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); }); // click on backdrop
+        dlg.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowRight' && cur < N) show(cur + 1);
+          if (e.key === 'ArrowLeft' && cur > 1) show(cur - 1);
+        });
+        var m = location.hash.match(/^#track-(\d+)$/);
+        if (m) open(+m[1]);
       })();
 
       // Sticky "Submit Proposal" button: show once the intro buttons scroll away,
